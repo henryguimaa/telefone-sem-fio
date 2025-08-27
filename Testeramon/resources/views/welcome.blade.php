@@ -1,0 +1,1 @@
+Bom dia quero ir embora
